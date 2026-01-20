@@ -1,0 +1,140 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --color-primary: #D9D9D9;
+    --color-secondary: #313131;
+    --color-secondary-light: #686868;
+}
+
+
+body {
+    min-height: 100vh;
+    min-width: 100%;
+    display: inline-block;
+    background-color: var(--color-primary);
+    font-family: sans-serif
+}
+
+/* Header */
+.logo_main {
+    height: 50px;
+}
+
+.nav_container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 25px 95px;
+    width: 100%;
+    gap: 45px;
+    background: var(--color-secondary);
+}
+
+
+.nav_ul {
+    display: flex;
+    align-items: center;
+    list-style: none;
+    /* gap: 20px; */
+}
+
+
+.nav_ul li {
+    height: 50px;
+}
+
+.nav_ul a {
+    height: 100%;
+    padding: 0 30px;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    color: white;
+    font-weight: lighter;
+    font-size: 20px;
+    border-radius: 8px;
+}
+
+.nav_ul a:hover {
+    background-color: var(--color-secondary-light);
+}
+
+.Searchbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    padding: 8px 14px;
+    background-color: var(--color-primary);
+    border-radius: 200px;
+    min-width: 300px;
+    max-width: 400px;
+    width: 100%;
+}
+
+
+.Searchbar h4 {
+    font-size: 16px;
+    font-style: italic;
+    font-weight: normal;
+    color: rgba(0, 0, 0, 0.6);
+}
+
+.icon_account {
+    height: 50px;
+}
+
+.content {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    margin: 65px 100px 50px 100px;
+}
+
+.carousel {
+    width: 1240px;
+    height: 350px;
+    position: relative;
+    background-image: url(poster.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    border-radius: 12px;
+}
+
+.carousel_arrow {
+    position: absolute;
+    width: 50px;
+    height: 50px;
+
+    font-size: 40px;
+    background: none;
+    border: none;
+    color: white;
+    cursor: pointer;
+}
+
+.carousel_arrow.left {
+    left: 20px;
+}
+
+.carousel_arrow.left {
+    right: 20px;
+}
+
+/* .carousel_poster {
+    width: 1240px;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 12px;
+} */
+
+.carousel_info {
+    position: absolute;
+    left: 30px;
+    bottom: 30px;
+}
