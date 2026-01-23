@@ -5,13 +5,98 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Browse</title>
+    <link rel="stylesheet" href="Browse.css">
+
 </head>
 
 <body>
-    <ul>
-        <a href="Home.html">Home</a>
-    </ul>
-    <h1>Browse</h1>
+    <!-- Navigation -->
+    <nav class="header">
+        <img class="logo_main" src="Chaujeqi.png" alt="Chaujeqi.Ge">
+        <ul class="nav_ul" id="nav_ul">
+            <li><a href="Home.html">Home</a></li>
+            <li><a href="Browse.html?type=type_text&value=Movies">Movies</a></li>
+            <li><a href="Browse.html?type=type_text&value=Series">Series</a></li>
+            <li><a href="Browse.html?type=genre_text&value=Action">Genres</a></li>
+            <li><a href="Browse.html?type=country_text&value=United States">Country</a></li>
+        </ul>
+        <div class="Searchbar">
+            <h4>Search for movies or series...</h4>
+            <img class="icon_search" src="search.png" alt="Search icon">
+        </div>
+        <button class="burger_menu" id="burger_menu">
+            <img class="burger_menu_img" src="burger_menu.png" alt="burger menu icon">
+        </button>
+        <img class="icon_account" src="account_circle.png" alt="Account icon">
+    </nav>
+
+
+
+    <div class="content">
+        <!-- Carousel -->
+        <div class="carousel">
+            <button class="carousel_arrow left">‹</button>
+            <button class="carousel_arrow right">›</button>
+            <div class="carousel_info">
+                <h2 class="carousel_title">Avengers: Endgame</h2>
+                <h2 class="carousel_year">2019</h2>
+                <button>Watch Now</button>
+            </div>
+            <div class="circles">
+                <div class="circle1"></div>
+                <div class="circle2"></div>
+                <div class="circle3"></div>
+            </div>
+        </div>
+
+        <!-- Filters -->
+        <div class="filters">
+            <div class="filter sort">
+                <h4 id="sort_text">Most popular</h4>
+                <h4>▼</h4>
+            </div>
+
+            <div class="filter type">
+                <h4 id="type_text">All</h4>
+                <h4>▼</h4>
+            </div>
+
+            <div class="filter country">
+                <h4 id="country_text">Choose country</h4>
+                <h4>▼</h4>
+            </div>
+
+            <div class="filter genre">
+                <h4 id="genre_text">Choose genre</h4>
+                <h4>▼</h4>
+            </div>
+
+        </div>
+
+        <!-- movies -->
+        <div id="movies" class="movies">
+
+        </div>
+    </div>
+
+    </div>
+    </div>
+
+    <footer>
+        <img src="Chaujeqi.png" alt="Chaujeqi.Ge">
+        <ul class="footer_ul">
+            <li><a href="Home.html">Home</a></li>
+            <li><a href="Browse.html">Movies</a></li>
+            <li><a href="Browse.html">Series</a></li>
+            <li><a href="Browse.html">Genres</a></li>
+            <li><a href="Browse.html">Country</a></li>
+        </ul>
+        <div class="information">
+            <h3>© 2026 Chaujeqi.ge</h3>
+            <h3>Student project, No copyrighted content is hosted.</h3>
+        </div>
+    </footer>
+    <script src="Browse.js"></script>
 </body>
 
 </html>

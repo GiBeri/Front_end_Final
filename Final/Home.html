@@ -6,41 +6,103 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Home</title>
     <link rel="stylesheet" href="Home.css">
-    <link rel="stylesheet" href="variables.css">
+
 </head>
 
 <body>
-    <nav class="nav_container">
+    <!-- Navigation -->
+    <nav class="header">
         <img class="logo_main" src="Chaujeqi.png" alt="Chaujeqi.Ge">
-        <ul class="nav_ul">
+        <ul class="nav_ul" id="nav_ul">
+            <li><a href="Home.html">Home</a></li>
+            <li><a href="Browse.html?type=type_text&value=Movies">Movies</a></li>
+            <li><a href="Browse.html?type=type_text&value=Series">Series</a></li>
+            <li><a href="Browse.html?type=genre_text&value=Action">Genres</a></li>
+            <li><a href="Browse.html?type=country_text&value=United States">Country</a></li>
+        </ul>
+        <div class="Searchbar">
+            <h4>Search for movies or series...</h4>
+            <img class="icon_search" src="search.png" alt="Search icon">
+        </div>
+        <button class="burger_menu" id="burger_menu">
+            <img class="burger_menu_img" src="burger_menu.png" alt="burger menu icon">
+        </button>
+        <img class="icon_account" src="account_circle.png" alt="Account icon">
+    </nav>
+
+
+
+    <div class="content">
+        <!-- Carousel -->
+        <div class="carousel">
+            <button class="carousel_arrow left">‹</button>
+            <button class="carousel_arrow right">›</button>
+            <div class="carousel_info">
+                <h2 class="carousel_title">Avengers: Endgame</h2>
+                <h2 class="carousel_year">2019</h2>
+                <button>Watch Now</button>
+            </div>
+            <div class="circles">
+                <div class="circle1"></div>
+                <div class="circle2"></div>
+                <div class="circle3"></div>
+            </div>
+        </div>
+
+        <!-- Categories -->
+        <div id="categories" class="categories">
+
+            <!-- popular movies -->
+            <div class="popular_movies">
+                <div class="category_title">
+                    <h3>Popular Movies</h3>
+                    <h3>See all</h3>
+                </div>
+                <div id="movies_popular_movies" class="movies">
+
+                </div>
+            </div>
+
+            <!-- Highest rating -->
+            <div class="highest_rating">
+                <div class="category_title">
+                    <h3>Highest rating</h3>
+                    <h3>See all</h3>
+                </div>
+                <div id="movies_highest_rating" class="movies">
+
+                </div>
+            </div>
+
+            <!-- Most watched -->
+            <div class="most_watched">
+                <div class="category_title">
+                    <h3>Most watched</h3>
+                    <h3>See all</h3>
+                </div>
+                <div id="movies_most_watched" class="movies">
+
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <footer>
+        <img src="Chaujeqi.png" alt="Chaujeqi.Ge">
+        <ul class="footer_ul">
             <li><a href="Home.html">Home</a></li>
             <li><a href="Browse.html">Movies</a></li>
             <li><a href="Browse.html">Series</a></li>
             <li><a href="Browse.html">Genres</a></li>
             <li><a href="Browse.html">Country</a></li>
         </ul>
-        <div class="Searchbar">
-            <h4>Search for movies or series...</h4>
-            <img class="icon_search" src="search.png" alt="Search icon">
+        <div class="information">
+            <h3>© 2026 Chaujeqi.ge</h3>
+            <h3>Student project, No copyrighted content is hosted.</h3>
         </div>
-        <img class="icon_account" src="account_circle.png" alt="Account icon">
-    </nav>
-
-    <div class="content">
-        <div class="carousel">
-            <!-- <img class="carousel_poster" src="poster.png" alt="movie poster"> -->
-            <button class="carousel_arrow left">‹</button>
-            <button class="carousel_arrow right">›</button>
-            <div class="carousel_">
-                <h2 class="carousel_title">Avengers: Endgame</h2>
-                <h2 class="carousel_year">2019</h2>
-                <button>Watch Now</button>
-            </div>
-        </div>
-
-
-
-    </div>
+    </footer>
+    <script src="Home.js"></script>
 </body>
 
 </html>

@@ -1,0 +1,374 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --color-primary: #D9D9D9;
+    --color-primary-dark: #b3b3b3;
+    --color-secondary: #313131;
+    --color-secondary-light: #686868;
+}
+
+
+/* html,
+body {
+    height: 100%;
+    margin: 0;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    background-color: var(--color-primary);
+    font-family: sans-serif;
+} */
+
+
+body {
+    min-height: 100vh;
+    min-width: 100%;
+    display: inline-block;
+    background-color: var(--color-primary);
+    font-family: sans-serif;
+    position: relative;
+}
+
+
+
+/* Header */
+.logo_main {
+    height: 50px;
+}
+
+.header {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    padding: 25px 95px;
+    max-width: 100%;
+    gap: 45px;
+    background: var(--color-secondary);
+    box-shadow: 4px 0 10px 0 rgba(0, 0, 0, 0.50);
+}
+
+.sticky {
+    position: sticky;
+    top: 0;
+    width: 100%;
+    z-index: 999;
+}
+
+.nav_ul {
+    display: flex;
+    align-items: center;
+    list-style: none;
+}
+
+
+.nav_ul li {
+    height: 50px;
+}
+
+.nav_ul a {
+    height: 100%;
+    padding: 0 30px;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    color: white;
+    font-weight: lighter;
+    font-size: 20px;
+    border-radius: 8px;
+}
+
+.nav_ul a:hover {
+    background-color: var(--color-secondary-light);
+}
+
+.Searchbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    padding: 8px 14px;
+    background-color: var(--color-primary);
+    border-radius: 200px;
+    min-width: 300px;
+    max-width: 400px;
+    width: 100%;
+}
+
+
+.Searchbar h4 {
+    font-size: 16px;
+    font-style: italic;
+    font-weight: normal;
+    color: rgba(0, 0, 0, 0.6);
+}
+
+.burger_menu {
+    background: none;
+    border: none;
+    padding: 5px;
+    border-radius: 8px;
+    display: none;
+}
+
+.burger_menu:hover {
+    background-color: var(--color-secondary-light);
+    cursor: pointer;
+}
+
+.icon_account {
+    height: 50px;
+}
+
+/* Main content */
+
+.content {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    margin: 65px 100px 50px 100px;
+}
+
+/* Carousel */
+.carousel {
+    width: 1240px;
+    height: 350px;
+    position: relative;
+    background-image: url(poster.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    border-radius: 12px;
+}
+
+.carousel_arrow {
+    position: absolute;
+    top: 50%;
+    transform: translate(0, -50%);
+    font-size: 60px;
+    color: white;
+    background: none;
+    border: none;
+    cursor: pointer;
+}
+
+.carousel_arrow.left {
+    position: absolute;
+    left: 15px;
+}
+
+.carousel_arrow.right {
+    position: absolute;
+    right: 15px;
+}
+
+.carousel_info {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    position: absolute;
+    left: 60px;
+    bottom: 30px;
+}
+
+.carousel_info h2 {
+    color: white;
+    font-size: 32px;
+    font-weight: bold;
+}
+
+.carousel_info button {
+    padding: 10px 50px;
+    border-radius: 10px;
+    font-size: 24px;
+    font-weight: bold;
+    border: 1px solid rgba(0, 0, 0, 0);
+}
+
+.carousel_info button:hover {
+    color: white;
+    background: var(--color-secondary);
+    border: 1px solid white;
+    cursor: pointer;
+}
+
+.circles {
+    position: absolute;
+    bottom: -20px;
+    left: 50%;
+    transform: translate(-50%, 0);
+    display: flex;
+    justify-content: center;
+    gap: 5px;
+}
+
+.circles div {
+    width: 14px;
+    height: 14px;
+    border-radius: 100%;
+}
+
+.circle1,
+.circle3 {
+    background: none;
+    border: 2px solid var(--color-secondary);
+}
+
+.circle2 {
+    background: var(--color-secondary);
+}
+
+/* Filters */
+.filters {
+    display: flex;
+    justify-content: start;
+    width: 1240px;
+    gap: 15px;
+    margin-top: 60px;
+}
+
+.filter {
+    display: flex;
+    justify-content: space-between;
+    gap: 25px;
+    background: var(--color-secondary);
+    min-width: 150px;
+    padding: 10px 20px;
+    border-radius: 100px;
+}
+
+.filter h4 {
+    color: white;
+    font-size: 16px;
+    font-weight: normal;
+}
+
+
+/* movies */
+.movies {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 30px;
+    margin-top: 30px;
+}
+
+.movie_poster {
+    width: 180px;
+    height: 250px;
+    border-radius: 8px;
+}
+
+.movie_details {
+    display: flex;
+    justify-content: space-between;
+    gap: 5px;
+}
+
+.movie1 {
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    max-width: 180px;
+    border-radius: 8px;
+}
+
+.movie1:hover {
+    background: var(--color-primary-dark);
+}
+
+/* Footer */
+footer {
+    display: flex;
+    flex-direction: column;
+    background: var(--color-secondary);
+    padding: 50px 70px;
+    gap: 30px;
+    width: 100%;
+}
+
+footer img {
+    height: 50px;
+    width: 230px;
+}
+
+.footer_ul {
+    display: flex;
+    list-style: none;
+    gap: 40px;
+    font-size: 24px;
+}
+
+.footer_ul a {
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+}
+
+.information {
+    display: flex;
+    justify-content: space-between;
+}
+
+.information h3 {
+    color: white;
+    font-size: 24px;
+    font-weight: normal;
+}
+
+/* mobile view */
+
+@media (max-width: 420px) {
+    /* .nav_ul {
+        display: none;
+    } */
+
+    .icon_account {
+        display: none;
+    }
+
+    .burger_menu {
+        display: block;
+    }
+
+
+    .header {
+        padding: 20px;
+        gap: 20px;
+    }
+
+    .nav_ul {
+        position: absolute;
+        top: 85px;
+        right: 0;
+        background-color: var(--color-secondary);
+        z-index: 999;
+        flex-direction: column;
+        border-bottom-left-radius: 10px;
+        padding-bottom: 25px;
+        display: none;
+        animation: slideIn 0.2s ease-out forwards;
+    }
+
+    .nav_ul.active {
+        display: flex;
+    }
+
+    @keyframes slideIn {
+        from {
+            right: -200px;
+        }
+
+        to {
+            right: 0;
+        }
+
+    }
+
+}
